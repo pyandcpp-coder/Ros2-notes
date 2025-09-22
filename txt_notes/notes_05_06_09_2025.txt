@@ -1,0 +1,27 @@
+Ros2 Services 
+
+- A ros2 service is a client/server system
+
+--> synchronous or  asynchronous
+--> one message type for request , one message type for response
+--> ca be written in py or cpp  directly inside the ros nodes
+--> a service server can only exist once but can have many clients 
+
+--> did various things for eg made a like python and cpp client and server ,, check the code 
+
+now here are the some commands
+
+--> ros2 service list
+--> ros2 node list 
+--> ros2 service type /<serivce_name>
+
+-->ros2 service call /<service_name> <data_type>/<press_tab> "{values/a: x, b: y}"
+
+
+---> we can also use 
+		-->rqt 
+
+		--> in plugins->services->service caller
+
+
+

@@ -1,0 +1,52 @@
+To create ros 2 node we first need a package 
+Package will alow us to seperate our code into re-usable blocks
+Each package is a independent unit 
+
+
+ros2 pkg create my_pkg_cpp --build-type amment_cpp/python --dependencies 
+
+colcon build 
+
+
+Ros2- nodes 
+-- subprograms in our application responsible for only one thing 
+-- combined into graph 
+-- communicate with each other through topics , services and parameters
+
+remember -- two nodes cannot have a same name 
+
+```
+from rclpy.node import Node
+rclpy.init(args=args)
+node = None("py_test") --> this "" is the name
+rclpy.spin(node) --> to continously running the node
+rclpy.shutdown()
+```
+
+to install the node and use with ros2
+```
+in setup.py
+in the last entry_points=['console_scripts':[
+"py_node" = my_py_pkg.my_first_node:main"
+py_node is the name ,, and after :  is the name of the fucktion we need to call
+```
+now to run this 
+first
+---build ==> colcol build --packages-select my_py_pkg ---> to build a select package
+then
+
+ros2 run my_py_pkg py_node (this is the executable name)
+(my_py_pkg --> this is the package name we want to run)
+
+
+// check the codes for their notes and comments
+
+
+// going futher now 
+
+
+rcl means --> ros client library (pure c lib)
+in rcl we have ros2middleware its has dds data-distributed services 
+rcl is the lowers client lib and bridgle for middleware 
+
+rclcpp is build on rcl

@@ -1,0 +1,10 @@
+1) did ros 2 activity see code for that the number activity 
+
+
+2) bags- concept ,, to record the topic data to be utilized later
+
+--> ros2 bag record /<topic_name> 
+--> ros2 bag record -o <file_name> /<topic_name> -- custome name for our 
+test 
+--> ros2 bag info <bag_name/file_name> -- to know more info about it 
+--> ros2 bag play "" 

@@ -1,0 +1,21 @@
+note : c++ publisher and subcriber show in the particular code , refer to that
+
+cli tools and commands 
+ros2 topic list --> to list down all the topics currently running
+ros2 topic info /<topic_name> -- to get to know more about that topic
+
+ros2 topic echo /<topic_name> -- i could then see the message from that topic
+
+ros2 interface show example_interfaces/msg/String --  will show the info about that 
+
+ros2 topic hz /<topic_name> -- if we want to know at what frequncy the mssg are being pub
+				on tha topic
+ros2 topic bw /<topic_name> -- to know the bandwidth 
+
+ros2 topic pub -r 5 /<topic_name> eample_interfaces/msg/String "{data:'hello'}"
+
+like node we can also rename the topic running 
+
+ros2 run my_pkg_name <node_name> --ros-args -r __node:=<new_name_node> -r <topic_name>:=<new_topic_name>
+
+

@@ -1,0 +1,13 @@
+notes
+1 st lec
+
+yrevash@yrevash:~$ ros2 run robot_state_publisher robot_state_publisher --ros-args -p robot_description:="$(xacro my_robot.urdf)"
+
+yrevash@yrevash:~$ ros2 run joint_state_publisher_gui joint_state_publisher_gui
+
+
+yrevash@yrevash:~$ ros2 run rviz2 rviz2
+
+rqt_graph 
+
+this we ran single times to run as a whole without urdf_tutorial

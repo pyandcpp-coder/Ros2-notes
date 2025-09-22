@@ -1,0 +1,19 @@
+so today leared about service and client and also build the same check 
+the code for more info 
+
+also 
+
+now new notes are 
+
+1) ROS2 - Parameters
+
+--> settings for your nodes,
+--> value set at run time
+--> ros2 param types : bool,int,double,string,lists..
+
+
+command ros2 run <pkg_name> <node_name> --ros-args -p <param_name>:=value / can be any number of time
+
+check the number activity code 
+
+same for cpp check the numberpub cpp for the same 

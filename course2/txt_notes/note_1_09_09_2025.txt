@@ -1,0 +1,54 @@
+urdf tutortial -- sudo apt install ros-jazzy-urdf-tutorial
+
+
+launched this file today as the first info prac
+saw  tf and robotmodel
+ ros2 launch urdf_tutorial display.launch.py model:=/opt/ros/jazzy/share/urdf_tutorial/urdf/08-macroed.urdf.xacro
+
+
+using 
+yrevash@yrevash:~$ ros2 run tf2_tools view_frames
+
+saw pdf of the how everything is connected
+
+
+--> what problem do we solve with TF
+
+	What we try to achieve with TF's:
+		- Keep a structured tree for all the joints/frames over time
+		
+	We want to know:
+		- how frames are placed relative to one another
+		- how they move relative to each other
+		
+		
+So what is a transform exatly ==> it is translation+rotation
+
+how to compute transforms?
+--> we need to keep track of each frame relative to other frams
+
+
+
+
+
+URDF --> Unified Robot Description Format
+
+	--> Description of all the elements in a robot
+	--> Used to generate the TFs ( Transforms ) 
+	-->XML
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

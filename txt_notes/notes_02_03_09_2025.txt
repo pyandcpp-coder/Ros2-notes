@@ -1,0 +1,58 @@
+todays notes
+1) ro2 {double tab} shows all the options associated with ros2
+2) ros2 node list --> to list all the running nodes
+3) ros2 node info {node_name} this is the command to know more about the running node
+
+--> now as we know that we should not run the same 2 or more nodes with the
+same name as it will have un-intendend behavior to avoid that
+we can run a node with a different name at the run time and command for it is
+
+--> ros2 run <my_pkg_name> <node_name> --ros-args -r __node:=<new_name>
+or 
+--> ros2 run <my_pkg_name> <node_name> --ros-args --remap __node:=<new_name>
+
+now one options for a  faster dev env is that we can setup a 
+
+--> colcon build --packages-select my_py_pkg --symlink-install
+Note : make sure the python package is executable with chmod +x
+
+now what this does is that if you make any changes to your pynode you dont 
+need to build the pkg again it will directly source that from the src folder
+thus the update will be comming right then and then
+
+also note that this method has bugs,, so colcon build still is a viable option
+
+new topic rqt --> rqt_graph 
+
+if we run rqt_graph it displays a visual interface for us to the running nodes
+
+`````````````````````````````````````````````````````````````````````````````
+`````````````````````````````````````````````````````````````````````````````
+`````````````````````````````````````````````````````````````````````````````
+				New Topic - Topics :,) 
+
+1) A topic is a named bus overy which nodes exchange message
+	--> unidirectional data stream (publisher/subscriber)
+	--> anonymous publisher only knows it is publishing to a topic
+		and a subscriber only knows it is subscribing to a topic
+	--> a topic only has a message type
+	--> can be written in any language (py,c++) directly in ros nodes
+	--> a node can have many publishers and subscribers for many different topic
+
+2) ros2 interface show example_interfaces/msg/String
+		--> string data 
+	this tells example_interfaces is a package  and String is a 
+	interface in the package 
+
+3) see the code for the publisher
+
+to listen without subcriber as of know we can
+firs check the publisher where -- ros2 topic list shows the topics 
+and by ros2 topic echo /<topic_name> we can listen to the out
+
+
+
+
+
+
+
